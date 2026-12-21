@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 本地虚拟环境
+.venv/
+venv/
+
+# 构建与打包产物
+build/
+dist/
+
+# 本地测试产物（截图、日志、证据）
+artifacts/
+*.log
+@AutomationLog.txt
+
+# 本地数据与编辑器
+.workbuddy/
+.idea/
+.vscode/
+*.miora
+Thumbs.db
+.DS_Store

@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "demo": true,
+  "settings": {
+    "next_user_seq": 2,
+    "templates": [
+      {
+        "name": "Win11-WorkBuddy-Base",
+        "note": "Windows 11 · 预装 WorkBuddy · 2 vCPU / 6 GB",
+        "created_at": "2026-12-19T16:34:23+08:00"
+      }
+    ],
+    "default_template": "Win11-WorkBuddy-Base",
+    "last_preset": "mixed",
+    "hidden_desktop": false
+  },
+  "slots": [
+    {
+      "id": "6f971150",
+      "label": "WorkBuddy · 账号 A",
+      "letter": "A",
+      "tier": "L2",
+      "status": "ready",
+      "app_name": "WorkBuddy",
+      "app_id": "workbuddy",
+      "source": {
+        "name": "WorkBuddy",
+        "root": "C:\\Program Files\\WorkBuddy",
+        "exe": "WorkBuddy.exe",
+        "kind": "directory",
+        "raw_path": "C:\\Program Files\\WorkBuddy",
+        "app_id": "workbuddy",
+        "launch_kind": "desktop"
+      },
+      "isolation_id": "BD-6F97-1150",
+      "created_at": "2026-12-19T16:34:23+08:00",
+      "updated_at": "2026-12-19T16:34:23+08:00",
+      "pid": null,
+      "last_error": null,
+      "login": {
+        "saved_at": null,
+        "files": 0,
+        "dir": "C:\\ProgramData\\BuddyDock\\slots\\6f971150\\login",
+        "encrypted": true,
+        "sources": [
+          ".workbuddy/auth",
+          ".workbuddy/keyblob",
+          ".workbuddy/login-device-nonce",
+          ".workbuddy/device-id",
+          ".workbuddy/device-id.machine",
+          ".workbuddy/user-state.json"
+        ]
+      },
+      "l2": {
+        "user": "BD_WB01",
+        "share_host_folders": false,
+        "install_dir": "C:\\ProgramData\\BuddyDock\\slots\\6f971150\\app",
+        "data_dir": "C:\\Users\\BD_WB01\\.workbuddy",
+        "secret_file": "C:\\ProgramData\\BuddyDock\\secrets\\6f971150.bin",
+        "provider": "demo"
+      },
+      "l3": null
+    },
+    {
+      "id": "f9608a08",
+      "label": "WorkBuddy · 账号 B",
+      "letter": "B",
+      "tier": "L3",
+      "status": "ready",
+      "app_name": "WorkBuddy",
+      "app_id": "workbuddy",
+      "source": {
+        "name": "WorkBuddy",
+        "root": "C:\\Program Files\\WorkBuddy",
+        "exe": "WorkBuddy.exe",
+        "kind": "directory",
+        "raw_path": "C:\\Program Files\\WorkBuddy",
+        "app_id": "workbuddy",
+        "launch_kind": "desktop"
+      },
+      "isolation_id": "BD-F960-8A08",
+      "created_at": "2026-12-19T16:34:23+08:00",
+      "updated_at": "2026-12-19T16:34:23+08:00",
+      "pid": null,
+      "last_error": null,
+      "login": {
+        "saved_at": null,
+        "files": 0,
+        "dir": "C:\\ProgramData\\BuddyDock\\slots\\f9608a08\\login",
+        "encrypted": true,
+        "sources": [
+          ".workbuddy/auth",
+          ".workbuddy/keyblob",
+          ".workbuddy/login-device-nonce",
+          ".workbuddy/device-id",
+          ".workbuddy/device-id.machine",
+          ".workbuddy/user-state.json"
+        ]
+      },
+      "l2": null,
+      "l3": {
+        "provider": "virtualbox",
+        "template": "Win11-WorkBuddy-Base",
+        "vm_name": "BD-L3-f9608a",
+        "vm_dir": "C:\\ProgramData\\BuddyDock\\slots\\f9608a08\\vm",
+        "memory_mb": 6144,
+        "cpus": 2
+      }
+    }
+  ],
+  "canvas": {
+    "nodes": [
+      {
+        "id": "cv-45479d",
+        "slot_id": "6f971150",
+        "label": "WorkBuddy · 账号 A",
+        "letter": "A",
+        "app_name": "WorkBuddy",
+        "tier": "L2",
+        "x": 0.22,
+        "y": 0.26,
+        "mcp": {
+          "linked": true,
+          "server": "buddydock",
+          "transport": "stdio+http",
+          "command": "BuddyDockBridge.exe --mcp",
+          "http_endpoint": "http://127.0.0.1:8765",
+          "mcp_tool": "buddydock_canvas",
+          "resource_uri": "buddydock://canvas/cv-45479d",
+          "slot_id": "6f971150",
+          "slot_tools": [
+            "buddydock_list_slots",
+            "buddydock_get_slot",
+            "buddydock_prepare_slot",
+            "buddydock_launch_slot",
+            "buddydock_stop_slot",
+            "buddydock_remove_slot",
+            "buddydock_list_windows",
+            "buddydock_focus_window",
+            "buddydock_canvas",
+            "buddydock_ui_snapshot",
+            "buddydock_ui_act"
+          ],
+          "linked_at": "2026-12-19T16:34:23+08:00"
+        },
+        "ai_control": false,
+        "added_at": "2026-12-19T16:34:23+08:00",
+        "updated_at": "2026-12-19T16:34:23+08:00",
+        "hidden_desktop": false
+      },
+      {
+        "id": "cv-ce07bf",
+        "slot_id": "f9608a08",
+        "label": "WorkBuddy · 账号 B",
+        "letter": "B",
+        "app_name": "WorkBuddy",
+        "tier": "L3",
+        "x": 0.78,
+        "y": 0.26,
+        "mcp": {
+          "linked": true,
+          "server": "buddydock",
+          "transport": "stdio+http",
+          "command": "BuddyDockBridge.exe --mcp",
+          "http_endpoint": "http://127.0.0.1:8765",
+          "mcp_tool": "buddydock_canvas",
+          "resource_uri": "buddydock://canvas/cv-ce07bf",
+          "slot_id": "f9608a08",
+          "slot_tools": [
+            "buddydock_list_slots",
+            "buddydock_get_slot",
+            "buddydock_prepare_slot",
+            "buddydock_launch_slot",
+            "buddydock_stop_slot",
+            "buddydock_remove_slot",
+            "buddydock_list_windows",
+            "buddydock_focus_window",
+            "buddydock_canvas",
+            "buddydock_ui_snapshot",
+            "buddydock_ui_act"
+          ],
+          "linked_at": "2026-12-19T16:34:23+08:00"
+        },
+        "ai_control": false,
+        "added_at": "2026-12-19T16:34:23+08:00",
+        "updated_at": "2026-12-19T16:34:23+08:00",
+        "hidden_desktop": false
+      }
+    ]
+  },
+  "logs": [
+    {
+      "ts": "2026-12-19T16:34:23+08:00",
+      "time": "16:34:23",
+      "level": "info",
+      "slot_id": "6f971150",
+      "message": "演示 · 登记隔离客户端「WorkBuddy · 账号 A」· L2 应用级"
+    },
+    {
+      "ts": "2026-12-19T16:34:23+08:00",
+      "time": "16:34:23",
+      "level": "info",
+      "slot_id": "f9608a08",
+      "message": "演示 · 登记隔离客户端「WorkBuddy · 账号 B」· L3 系统级"
+    },
+    {
+      "ts": "2026-12-19T16:34:23+08:00",
+      "time": "16:34:23",
+      "level": "success",
+      "slot_id": "6f971150",
+      "message": "演示 · 已将「WorkBuddy · 账号 A」加入协作画布，并自动链接 MCP 中转（buddydock_canvas）"
+    },
+    {
+      "ts": "2026-12-19T16:34:23+08:00",
+      "time": "16:34:23",
+      "level": "success",
+      "slot_id": "f9608a08",
+      "message": "演示 · 已将「WorkBuddy · 账号 B」加入协作画布，并自动链接 MCP 中转（buddydock_canvas）"
+    },
+    {
+      "ts": "2026-12-19T16:34:23+08:00",
+      "time": "16:34:23",
+      "level": "success",
+      "slot_id": null,
+      "message": "演示 · 演示环境已就绪：已生成 1 个 L2 应用级槽位与 1 个 L3 系统级槽位，并自动加入协作画布"
+    }
+  ],
+  "demo_seeded": true,
+  "meta": {
+    "created_by": "BuddyDock 1.6.4"
+  }
+}
